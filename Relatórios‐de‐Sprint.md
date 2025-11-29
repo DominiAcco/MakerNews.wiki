@@ -9,7 +9,7 @@ Os relatórios incluem:
 
 Sprints disponíveis:
 
-## Relatórios‐de‐Sprint Sprint 1
+##  Sprint 1
 
 | Data                  | Tarefa                                                                    | Entrega      | Próxima Sprint                                      |
 |-----------------------|---------------------------------------------------------------------------|--------------|------------------------------------------------------|
