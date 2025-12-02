@@ -1,1 +1,28 @@
-Welcome to the MakerNews wiki!
+# Bem-vindo ao MAKERLAB!
+
+Esta é a Wiki do nosso projeto. É o lugar para você ver o que estamos fazendo e como pode ajudar.
+
+##  O Projeto
+
+Somos um **Laboratório Maker** focado em **Robótica, Eletrônica e Impressão 3D**. Nosso objetivo é transformar ideias em realidade.
+
+---
+
+##  Onde Ir Agora? (Links Rápidos)
+
+| Ação | Link | O que é? |
+| :--- | :--- | :--- |
+| **Contribua** | **[Guia de Contribuição](Contribute)** | Como configurar seu ambiente e enviar seu código. |
+| **Ver o Plano** | **[Relatórios e Backlog](Relatorios-Backlog)** | O que fizemos (Sprints 1 e 2) e o que estamos fazendo (Sprint Atual). |
+
+---
+
+## Status Atual
+
+Estamos na **Sprint 3**. O foco principal agora são as melhorias de UX e layout dos componentes do site.
+
+| Sprint | Status |
+| :--- | :--- |
+| **Sprint 1** | ✅ Concluída |
+| **Sprint 2** | ✅ Concluída |
+| **Sprint 3** | ✅ Concluída |
