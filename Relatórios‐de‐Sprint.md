@@ -14,11 +14,12 @@ Sprints disponíveis:
 
 | Data | Tarefa | Entrega | Próxima Sprint |
 |------|--------|---------|----------------|
-| 17/11/2025 – 25/11/2025 | **(5) Criar tela de cadastro de publicações conforme o Figma** | Concluído | — |
+| 17/11/2025 – 25/11/2025 | **(3) Criar tela de cadastro de publicações conforme o Figma** | Concluído | — |
 | 17/11/2025 – 25/11/2025 | **(3) Criar conexão com o MongoDB para cadastro de publicações** | Concluído | — |
 | 17/11/2025 – 25/11/2025 | **(0.5) Criar protótipo de modal para cadastro de nova publicação no Figma** | Concluído | — |
 | 17/11/2025 – 25/11/2025 | **(0.5) Criar projeto em Next.js usando ShadCN** | Concluído | — |
 
+Total de history points: 7
 
 ## Sprint 2
 
@@ -33,4 +34,6 @@ Sprints disponíveis:
 | 26/11/2025 – 28/11/2025 | **#14 – (0.5) Implementar filtros de status e categoria** | Concluído | — |
 | 26/11/2025 – 28/11/2025 | **#11 – (3) Configuração do Ambiente de Produção e Deploy na Vercel** | Concluído | — |
 | 26/11/2025 – 28/11/2025 | **#16 – (3) Configurar middleware para proteção de rotas** | Não concluído | Ficou para a próxima sprint |
+
+Total de history points: 11.5
 
