@@ -17,6 +17,16 @@ Somos um **Laboratório Maker** focado em **Robótica, Eletrônica e Impressão 
 | **Ver o Plano** | **[Relatórios‐de‐Sprint](Relatórios‐de‐Sprint)** | O que fizemos (Sprints 1 e 2) e o que estamos fazendo (Sprint Atual). |
 
 ---
+## 🛠️ Ferramentas do Projeto
+
+Acesse as plataformas de gestão e design que usamos para manter o projeto organizado.
+
+| Ferramenta | Status | Link |
+| :--- | :--- | :--- |
+| **Trello (Backlog)** | 📈 Ativo | [**Acessar Board**](https://trello.com/b/2d62j6TM/lab-maker) |
+| **Figma (Design/UX)** | 🎨 Ativo | [**Acessar Protótipo**](https://www.figma.com/design/V4xsocuaC8zxHk5LY91lob/Ecommerce?node-id=162-2&p=f&t=34aPg1CZFtdsfxYC-0) |
+
+---
 
 ## Status Atual
 
