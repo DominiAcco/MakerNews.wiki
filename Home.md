@@ -12,6 +12,7 @@ Somos um **Laboratório Maker** focado em **Robótica, Eletrônica e Impressão 
 
 | Ação | Link | O que é? |
 | :--- | :--- | :--- |
+| **Documento de Visão** | **[Documento de Visão](Documento-de-Visao)** | O propósito, objetivos e escopo de alto nível do projeto. |
 | **Contribua** | **[Guia de Contribuição](Contribute)** | Como configurar seu ambiente e enviar seu código. |
 | **Ver o Plano** | **[Relatórios‐de‐Sprint](Relatórios‐de‐Sprint)** | O que fizemos (Sprints 1 e 2) e o que estamos fazendo (Sprint Atual). |
 
