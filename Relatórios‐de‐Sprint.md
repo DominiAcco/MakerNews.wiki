@@ -20,6 +20,8 @@ Sprints disponíveis:
 | 17/11/2025 – 25/11/2025 | **(0.5) Criar projeto em Next.js usando ShadCN** | Concluído | — |
 
 **Total de history points desta Sprint:** **7**
+<img width="345" height="692" alt="image" src="https://github.com/user-attachments/assets/8df58214-b5ad-4c59-82ca-968e97130b7a" />
+
 
 ## Sprint 2
 
@@ -36,6 +38,7 @@ Sprints disponíveis:
 | 26/11/2025 – 28/11/2025 | **#16 – (3) Configurar middleware para proteção de rotas** | Não concluído | Ficou para a próxima sprint |
 
 **Total de history points desta Sprint:** **11.5**
+<img width="304" height="756" alt="image" src="https://github.com/user-attachments/assets/2035fe52-0cfd-4ed8-b056-4eb4abc3a1f3" />
 
 ## Sprint 3
 
@@ -56,4 +59,6 @@ Sprints disponíveis:
 | 28/11/2025 – 02/12/2025 | **#59 – (1) Cria tela de contato** | Concluído | — |
 
 **Total de history points desta Sprint:** **16.5**
+<img width="1141" height="689" alt="image" src="https://github.com/user-attachments/assets/ea029eda-b0b4-431e-83c7-f28ec76441da" />
+
 
