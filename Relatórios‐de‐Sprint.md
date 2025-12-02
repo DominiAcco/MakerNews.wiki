@@ -41,19 +41,19 @@ Sprints disponíveis:
 
 | Data | Tarefa | Entrega | Próxima Sprint |
 | :--- | :--- | :--- | :--- |
-| 28/11/2025 – 05/12/2025 | **#54 – (1) Criar tela de todas as publicações** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#47 – (1) Criar sessão de publicações** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#35 – (1) Criar sessão de logout** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#16 – (3) Configurar middleware para proteção de rotas** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#36 – (0.5) Criar tela de login (apenas visual)** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#49 – (1) Criar sessão "Infraestrutura"** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#58 – (1) Criar Footer** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#48 – (1) Criar sessão "O que é o maker?"** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#46 – (1) Criar tela inicial com banners** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#39 – (1) Adicionar verificação de token antes de qualquer POST, PUT, DELETE ou GET** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#43 – (3) Fazer CRUD completo do admin** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#33 – (1) Adicionar outro campo em publicação de texto corrido** | Concluído | — |
-| 28/11/2025 – 05/12/2025 | **#59 – (1) Cria tela de contato** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#54 – (1) Criar tela de todas as publicações** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#47 – (1) Criar sessão de publicações** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#35 – (1) Criar sessão de logout** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#16 – (3) Configurar middleware para proteção de rotas** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#36 – (0.5) Criar tela de login (apenas visual)** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#49 – (1) Criar sessão "Infraestrutura"** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#58 – (1) Criar Footer** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#48 – (1) Criar sessão "O que é o maker?"** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#46 – (1) Criar tela inicial com banners** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#39 – (1) Adicionar verificação de token antes de qualquer POST, PUT, DELETE ou GET** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#43 – (3) Fazer CRUD completo do admin** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#33 – (1) Adicionar outro campo em publicação de texto corrido** | Concluído | — |
+| 28/11/2025 – 02/12/2025 | **#59 – (1) Cria tela de contato** | Concluído | — |
 
-**Total de history points desta Sprint:** **15.5**
+**Total de history points desta Sprint:** **16.5**
 
