@@ -13,7 +13,7 @@ Somos um **Laboratório Maker** focado em **Robótica, Eletrônica e Impressão 
 | Ação | Link | O que é? |
 | :--- | :--- | :--- |
 | **Contribua** | **[Guia de Contribuição](Contribute)** | Como configurar seu ambiente e enviar seu código. |
-| **Ver o Plano** | **[Relatórios e Backlog](Relatorios-Backlog)** | O que fizemos (Sprints 1 e 2) e o que estamos fazendo (Sprint Atual). |
+| **Ver o Plano** | **Relatórios‐de‐Sprint** | O que fizemos (Sprints 1 e 2) e o que estamos fazendo (Sprint Atual). |
 
 ---
 
