@@ -1,4 +1,4 @@
-## 🗂 Coleção: `publications`
+## Coleção: `publications`
 
 ### **Descrição**
 Armazena as publicações e conteúdos jornalísticos do site.
@@ -25,7 +25,7 @@ Armazena as publicações e conteúdos jornalísticos do site.
 
 ---
 
-## 🗂 Coleção: `admin`
+## Coleção: `admin`
 
 ### **Descrição**
 Armazena usuários administradores que podem gerenciar publicações.
