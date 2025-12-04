@@ -1,4 +1,4 @@
-# Bem-vindo ao MAKERLAB!
+# Bem-vindo ao MAKERNEWS!
 
 Esta é a Wiki do nosso projeto. É o lugar para você ver o que estamos fazendo e como pode ajudar.
 
